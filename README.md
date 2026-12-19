@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/abdca7db-e78a-447b-9811-6efeaf0d6cbc
+
 # Conditional Denoising Diffusion Probabilistic Model (DDPM) in PyTorch
 
 A standalone PyTorch implementation of a **Conditional Denoising Diffusion Probabilistic Model (DDPM)** featuring a custom **U-Net noise predictor**, **Sinusoidal Timestep Embeddings**, **Context Dropout**, and **Classifier-Free Diffusion Guidance (CFG)** for class-conditioned image synthesis.
@@ -8,7 +12,8 @@ A standalone PyTorch implementation of a **Conditional Denoising Diffusion Proba
 
 
 - **Credential:** NVIDIA Deep Learning Institute (DLI) Certificate of Competency — *Generative AI with Diffusion Models* (Issued March 14, 2026)
-- **Credential ID:** `TTLgT1FWTCu57Ig0N80uGA` — [Verify on NVIDIA DLI](https://learn.nvidia.com/certificates?id=TTLgT1FWTCu57Ig0N80uGA)
+- **Credential ID:** `TTLgT1FWTCu57Ig0N80uGA` — [Verify on NVIDIA DLI](https://learn.nvidia.com/certificates?id=TTLgT1FWTCu57Ig0N80uGA)
+
 
 ![NVIDIA DLI Certificate - Generative AI with Diffusion Models](assets/Certificate_of_Competency.png)
 
